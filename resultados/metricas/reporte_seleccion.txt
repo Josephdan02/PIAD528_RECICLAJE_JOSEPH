@@ -1,0 +1,22 @@
+================================================================
+SELECCION DEFINITIVA DEL DATASET - RECYCLE VISION AI
+================================================================
+Fecha/hora : 2026-12-05T09:21:06
+Semilla    : 42
+Objetivo   : 100/clase, ~20 prueba/clase
+Anti-fuga  : clusters dHash hamming <= 8
+
+papel     : seleccionadas=100 (clusters usados=94) | train=80 test=20 | clusters totales=452
+plastico  : seleccionadas=100 (clusters usados=100) | train=80 test=20 | clusters totales=373
+metal     : seleccionadas=100 (clusters usados=96) | train=80 test=20 | clusters totales=320
+
+TOTAL seleccion: 300 imagenes
+grupo     entrenamiento  prueba
+clase                          
+papel                80      20
+plastico             80      20
+metal                80      20
+
+CSV    : D:\5 SEMESTRE\PIAD528_RECICLAJE\resultados\metricas\inventario_seleccionado.csv
+Tiempo : 2.6 s
+================================================================

@@ -196,15 +196,24 @@ Registra predicción, confianza y **tiempo de inferencia en ms**.
 
 ---
 
-## Resultados
+## Resultados (dataset real definitivo)
 
-Los resultados reales dependen del dataset. Con el dataset sintético de
-prueba del pipeline (`datos_prueba/`) ambos modelos alcanzaron 100 % de
-accuracy de prueba — valor sin valor académico, solo valida el flujo.
-**Las métricas definitivas se obtendrán con las 60 fotografías reales.**
+Dataset: **300 fotografías reales** (100/clase) seleccionadas por
+`scripts/seleccionar_dataset.py` con semilla 42 y separación por grupos
+anti-fuga (dHash). División: **240 train / 60 test**.
 
-Consulta `resultados/metricas/` para los JSON/CSV generados y
-`informes/` para el documento Word.
+| Modelo | Accuracy test | Macro F1 |
+|---|---|---|
+| Sequential (MobileNetV2 + Dense128) | **95.0 %** | 0.9504 |
+| Functional (MobileNetV2 + cabeza profunda) | **95.0 %** | 0.9496 |
+
+Modelo exportado: **Sequential** (misma accuracy, macro F1 marginalmente
+superior y arquitectura más simple).
+
+- TFLite sobre las 60 imágenes de prueba: **accuracy 95.0 %**, ~8.4 ms/imagen.
+- Detalle en `resultados/metricas/` y `resultados/predicciones/`.
+- `datos_prueba/` contiene solo imágenes sintéticas de validación técnica;
+  no participa en los resultados académicos.
 
 ---
 

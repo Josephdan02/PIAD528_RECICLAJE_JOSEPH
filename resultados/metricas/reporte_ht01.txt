@@ -1,27 +1,27 @@
 ================================================================
 RECYCLE VISION AI - HT-01: REPORTE DE PREPARACION DE DATOS
 ================================================================
-Fecha/hora      : 2026-12-05T08:52:21
+Fecha/hora      : 2026-12-05T09:18:16
 Sistema         : Windows 11
 Procesador      : AMD64 Family 26 Model 96 Stepping 0, AuthenticAMD
 GPU (TF)        : no disponible (CPU)
-RAM             : no consultable (instalar psutil)
+RAM total/dispo : 33.5 GB / 6.6 GB
 Semilla split   : 42
-Tiempo ejecucion: 6.26 s
+Tiempo ejecucion: 8.38 s
 
 RESUMEN POR CLASE
 grupo     entrenamiento  prueba
 clase                          
-papel                 6       2
-plastico              6       2
-metal                 6       2
+papel               446     148
+plastico            283      94
+metal               308     102
 
-Total imagenes validas : 24
-Total entrenamiento   : 18
-Total prueba          : 6
+Total imagenes validas : 1381
+Total entrenamiento   : 1037
+Total prueba          : 344
 
 DISTRIBUCION PORCENTUAL
-  papel     :  33.3%
-  plastico  :  33.3%
-  metal     :  33.3%
+  papel     :  43.0%
+  plastico  :  27.3%
+  metal     :  29.7%
 ================================================================

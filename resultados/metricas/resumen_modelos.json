@@ -1,10 +1,10 @@
 {
   "sequential": {
-    "accuracy": 1.0,
-    "f1_macro": 1.0
+    "accuracy": 0.95,
+    "f1_macro": 0.9503960808838858
   },
   "functional": {
-    "accuracy": 1.0,
-    "f1_macro": 1.0
+    "accuracy": 0.95,
+    "f1_macro": 0.9495622263914947
   }
 }

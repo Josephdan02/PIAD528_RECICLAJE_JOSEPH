@@ -1,90 +1,782 @@
 [
   {
-    "imagen": "datos_prueba\\papel\\sintetico_papel_00.jpg",
-    "clase_predicha": "papel",
-    "confianza": 0.8524965047836304,
+    "imagen": "datos\\metal\\metal179.jpg",
+    "clase_predicha": "metal",
+    "confianza": 0.9988799691200256,
     "probabilidades": {
-      "papel": 0.8524965047836304,
-      "plastico": 0.008620742708444595,
-      "metal": 0.13888274133205414
+      "papel": 0.0010992425959557295,
+      "plastico": 2.0884812329313718e-05,
+      "metal": 0.9988799691200256
     },
-    "tiempo_inferencia_ms": 7.52
+    "tiempo_inferencia_ms": 7.91,
+    "clase_real": "metal",
+    "correcto": true
   },
   {
-    "imagen": "datos_prueba\\papel\\sintetico_papel_01.jpg",
-    "clase_predicha": "papel",
-    "confianza": 0.9986016154289246,
+    "imagen": "datos\\metal\\metal189.jpg",
+    "clase_predicha": "metal",
+    "confianza": 0.9871533513069153,
     "probabilidades": {
-      "papel": 0.9986016154289246,
-      "plastico": 0.0009053420508280396,
-      "metal": 0.0004930996219627559
+      "papel": 0.00010326803749194369,
+      "plastico": 0.0127433305606246,
+      "metal": 0.9871533513069153
     },
-    "tiempo_inferencia_ms": 6.73
+    "tiempo_inferencia_ms": 8.9,
+    "clase_real": "metal",
+    "correcto": true
   },
   {
-    "imagen": "datos_prueba\\papel\\sintetico_papel_02.jpg",
-    "clase_predicha": "papel",
-    "confianza": 0.9974082112312317,
+    "imagen": "datos\\metal\\metal220.jpg",
+    "clase_predicha": "metal",
+    "confianza": 0.9999990463256836,
     "probabilidades": {
-      "papel": 0.9974082112312317,
-      "plastico": 0.0008895274950191379,
-      "metal": 0.0017022957326844335
+      "papel": 6.48263835500984e-07,
+      "plastico": 3.543892717061681e-07,
+      "metal": 0.9999990463256836
     },
-    "tiempo_inferencia_ms": 7.29
+    "tiempo_inferencia_ms": 7.13,
+    "clase_real": "metal",
+    "correcto": true
   },
   {
-    "imagen": "datos_prueba\\papel\\sintetico_papel_03.jpg",
-    "clase_predicha": "papel",
-    "confianza": 0.9495256543159485,
+    "imagen": "datos\\metal\\metal229.jpg",
+    "clase_predicha": "metal",
+    "confianza": 0.999880313873291,
     "probabilidades": {
-      "papel": 0.9495256543159485,
-      "plastico": 0.03482205420732498,
-      "metal": 0.015652334317564964
+      "papel": 5.4455937060993165e-05,
+      "plastico": 6.521022442029789e-05,
+      "metal": 0.999880313873291
     },
-    "tiempo_inferencia_ms": 6.68
+    "tiempo_inferencia_ms": 8.54,
+    "clase_real": "metal",
+    "correcto": true
   },
   {
-    "imagen": "datos_prueba\\papel\\sintetico_papel_04.jpg",
-    "clase_predicha": "papel",
-    "confianza": 0.9851841926574707,
+    "imagen": "datos\\metal\\metal259.jpg",
+    "clase_predicha": "metal",
+    "confianza": 0.9884585738182068,
     "probabilidades": {
-      "papel": 0.9851841926574707,
-      "plastico": 0.012190833687782288,
-      "metal": 0.002624937565997243
+      "papel": 0.011417527683079243,
+      "plastico": 0.00012401037383824587,
+      "metal": 0.9884585738182068
     },
-    "tiempo_inferencia_ms": 7.21
+    "tiempo_inferencia_ms": 7.27,
+    "clase_real": "metal",
+    "correcto": true
   },
   {
-    "imagen": "datos_prueba\\papel\\sintetico_papel_05.jpg",
-    "clase_predicha": "papel",
-    "confianza": 0.9940407872200012,
+    "imagen": "datos\\metal\\metal265.jpg",
+    "clase_predicha": "metal",
+    "confianza": 0.999822199344635,
     "probabilidades": {
-      "papel": 0.9940407872200012,
-      "plastico": 0.0024251281283795834,
-      "metal": 0.0035341677721589804
+      "papel": 0.0001742817839840427,
+      "plastico": 3.6336191442387644e-06,
+      "metal": 0.999822199344635
     },
-    "tiempo_inferencia_ms": 12.08
+    "tiempo_inferencia_ms": 8.4,
+    "clase_real": "metal",
+    "correcto": true
   },
   {
-    "imagen": "datos_prueba\\papel\\sintetico_papel_06.jpg",
-    "clase_predicha": "papel",
-    "confianza": 0.9980745315551758,
+    "imagen": "datos\\metal\\metal267.jpg",
+    "clase_predicha": "metal",
+    "confianza": 0.9994832277297974,
     "probabilidades": {
-      "papel": 0.9980745315551758,
-      "plastico": 0.0009182178764604032,
-      "metal": 0.001007293933071196
+      "papel": 3.139008185826242e-05,
+      "plastico": 0.0004854408325627446,
+      "metal": 0.9994832277297974
     },
-    "tiempo_inferencia_ms": 7.51
+    "tiempo_inferencia_ms": 9.16,
+    "clase_real": "metal",
+    "correcto": true
   },
   {
-    "imagen": "datos_prueba\\papel\\sintetico_papel_07.jpg",
-    "clase_predicha": "papel",
-    "confianza": 0.9910036325454712,
+    "imagen": "datos\\metal\\metal269.jpg",
+    "clase_predicha": "metal",
+    "confianza": 0.9999115467071533,
     "probabilidades": {
-      "papel": 0.9910036325454712,
-      "plastico": 0.00335133564658463,
-      "metal": 0.0056450823321938515
+      "papel": 1.9001250620931387e-05,
+      "plastico": 6.944590859347954e-05,
+      "metal": 0.9999115467071533
     },
-    "tiempo_inferencia_ms": 7.58
+    "tiempo_inferencia_ms": 7.67,
+    "clase_real": "metal",
+    "correcto": true
+  },
+  {
+    "imagen": "datos\\metal\\metal274.jpg",
+    "clase_predicha": "metal",
+    "confianza": 0.9135082960128784,
+    "probabilidades": {
+      "papel": 0.0864013060927391,
+      "plastico": 9.036760457092896e-05,
+      "metal": 0.9135082960128784
+    },
+    "tiempo_inferencia_ms": 8.46,
+    "clase_real": "metal",
+    "correcto": true
+  },
+  {
+    "imagen": "datos\\metal\\metal293.jpg",
+    "clase_predicha": "metal",
+    "confianza": 0.9637349247932434,
+    "probabilidades": {
+      "papel": 0.0070899599231779575,
+      "plastico": 0.0291751641780138,
+      "metal": 0.9637349247932434
+    },
+    "tiempo_inferencia_ms": 7.18,
+    "clase_real": "metal",
+    "correcto": true
+  },
+  {
+    "imagen": "datos\\metal\\metal312.jpg",
+    "clase_predicha": "metal",
+    "confianza": 0.9988188147544861,
+    "probabilidades": {
+      "papel": 0.0011014812625944614,
+      "plastico": 7.963793905219063e-05,
+      "metal": 0.9988188147544861
+    },
+    "tiempo_inferencia_ms": 7.47,
+    "clase_real": "metal",
+    "correcto": true
+  },
+  {
+    "imagen": "datos\\metal\\metal333.jpg",
+    "clase_predicha": "metal",
+    "confianza": 0.9935050010681152,
+    "probabilidades": {
+      "papel": 7.368947990471497e-05,
+      "plastico": 0.006421343423426151,
+      "metal": 0.9935050010681152
+    },
+    "tiempo_inferencia_ms": 9.6,
+    "clase_real": "metal",
+    "correcto": true
+  },
+  {
+    "imagen": "datos\\metal\\metal341.jpg",
+    "clase_predicha": "metal",
+    "confianza": 0.999994158744812,
+    "probabilidades": {
+      "papel": 2.5086560526688118e-06,
+      "plastico": 3.3135481771751074e-06,
+      "metal": 0.999994158744812
+    },
+    "tiempo_inferencia_ms": 7.78,
+    "clase_real": "metal",
+    "correcto": true
+  },
+  {
+    "imagen": "datos\\metal\\metal352.jpg",
+    "clase_predicha": "metal",
+    "confianza": 0.9898177981376648,
+    "probabilidades": {
+      "papel": 0.010126849636435509,
+      "plastico": 5.528179826796986e-05,
+      "metal": 0.9898177981376648
+    },
+    "tiempo_inferencia_ms": 7.95,
+    "clase_real": "metal",
+    "correcto": true
+  },
+  {
+    "imagen": "datos\\metal\\metal36.jpg",
+    "clase_predicha": "metal",
+    "confianza": 0.9998892545700073,
+    "probabilidades": {
+      "papel": 1.5104478734428994e-05,
+      "plastico": 9.561385377310216e-05,
+      "metal": 0.9998892545700073
+    },
+    "tiempo_inferencia_ms": 8.45,
+    "clase_real": "metal",
+    "correcto": true
+  },
+  {
+    "imagen": "datos\\metal\\metal389.jpg",
+    "clase_predicha": "metal",
+    "confianza": 0.9999135732650757,
+    "probabilidades": {
+      "papel": 5.326678092387738e-06,
+      "plastico": 8.10221245046705e-05,
+      "metal": 0.9999135732650757
+    },
+    "tiempo_inferencia_ms": 7.0,
+    "clase_real": "metal",
+    "correcto": true
+  },
+  {
+    "imagen": "datos\\metal\\metal49.jpg",
+    "clase_predicha": "metal",
+    "confianza": 0.9963932633399963,
+    "probabilidades": {
+      "papel": 0.00028127789846621454,
+      "plastico": 0.003325422527268529,
+      "metal": 0.9963932633399963
+    },
+    "tiempo_inferencia_ms": 9.07,
+    "clase_real": "metal",
+    "correcto": true
+  },
+  {
+    "imagen": "datos\\metal\\metal58.jpg",
+    "clase_predicha": "papel",
+    "confianza": 0.7037711143493652,
+    "probabilidades": {
+      "papel": 0.7037711143493652,
+      "plastico": 0.0647013857960701,
+      "metal": 0.23152750730514526
+    },
+    "tiempo_inferencia_ms": 7.19,
+    "clase_real": "metal",
+    "correcto": false
+  },
+  {
+    "imagen": "datos\\metal\\metal6.jpg",
+    "clase_predicha": "metal",
+    "confianza": 0.8699348568916321,
+    "probabilidades": {
+      "papel": 0.12163553386926651,
+      "plastico": 0.008429566398262978,
+      "metal": 0.8699348568916321
+    },
+    "tiempo_inferencia_ms": 8.32,
+    "clase_real": "metal",
+    "correcto": true
+  },
+  {
+    "imagen": "datos\\metal\\metal78.jpg",
+    "clase_predicha": "metal",
+    "confianza": 0.98226398229599,
+    "probabilidades": {
+      "papel": 0.01031049620360136,
+      "plastico": 0.007425626739859581,
+      "metal": 0.98226398229599
+    },
+    "tiempo_inferencia_ms": 9.26,
+    "clase_real": "metal",
+    "correcto": true
+  },
+  {
+    "imagen": "datos\\papel\\paper156.jpg",
+    "clase_predicha": "papel",
+    "confianza": 0.9993067979812622,
+    "probabilidades": {
+      "papel": 0.9993067979812622,
+      "plastico": 0.00037068125675432384,
+      "metal": 0.00032249404466710985
+    },
+    "tiempo_inferencia_ms": 7.18,
+    "clase_real": "papel",
+    "correcto": true
+  },
+  {
+    "imagen": "datos\\papel\\paper182.jpg",
+    "clase_predicha": "papel",
+    "confianza": 0.9971452355384827,
+    "probabilidades": {
+      "papel": 0.9971452355384827,
+      "plastico": 9.67738469626056e-06,
+      "metal": 0.0028450987301766872
+    },
+    "tiempo_inferencia_ms": 8.94,
+    "clase_real": "papel",
+    "correcto": true
+  },
+  {
+    "imagen": "datos\\papel\\paper195.jpg",
+    "clase_predicha": "papel",
+    "confianza": 0.999018669128418,
+    "probabilidades": {
+      "papel": 0.999018669128418,
+      "plastico": 0.00013449341349769384,
+      "metal": 0.0008469052263535559
+    },
+    "tiempo_inferencia_ms": 8.92,
+    "clase_real": "papel",
+    "correcto": true
+  },
+  {
+    "imagen": "datos\\papel\\paper224.jpg",
+    "clase_predicha": "papel",
+    "confianza": 0.9999442100524902,
+    "probabilidades": {
+      "papel": 0.9999442100524902,
+      "plastico": 2.6766319933813065e-06,
+      "metal": 5.311786662787199e-05
+    },
+    "tiempo_inferencia_ms": 7.54,
+    "clase_real": "papel",
+    "correcto": true
+  },
+  {
+    "imagen": "datos\\papel\\paper268.jpg",
+    "clase_predicha": "papel",
+    "confianza": 0.9997591376304626,
+    "probabilidades": {
+      "papel": 0.9997591376304626,
+      "plastico": 1.2331084690231364e-05,
+      "metal": 0.00022864075435791165
+    },
+    "tiempo_inferencia_ms": 8.18,
+    "clase_real": "papel",
+    "correcto": true
+  },
+  {
+    "imagen": "datos\\papel\\paper314.jpg",
+    "clase_predicha": "papel",
+    "confianza": 0.9914562106132507,
+    "probabilidades": {
+      "papel": 0.9914562106132507,
+      "plastico": 0.008343509398400784,
+      "metal": 0.00020022652461193502
+    },
+    "tiempo_inferencia_ms": 7.28,
+    "clase_real": "papel",
+    "correcto": true
+  },
+  {
+    "imagen": "datos\\papel\\paper315.jpg",
+    "clase_predicha": "papel",
+    "confianza": 0.9990221261978149,
+    "probabilidades": {
+      "papel": 0.9990221261978149,
+      "plastico": 0.0009381211712025106,
+      "metal": 3.9785409171599895e-05
+    },
+    "tiempo_inferencia_ms": 8.19,
+    "clase_real": "papel",
+    "correcto": true
+  },
+  {
+    "imagen": "datos\\papel\\paper36.jpg",
+    "clase_predicha": "papel",
+    "confianza": 0.9999926090240479,
+    "probabilidades": {
+      "papel": 0.9999926090240479,
+      "plastico": 3.452368218859192e-06,
+      "metal": 3.983539045293583e-06
+    },
+    "tiempo_inferencia_ms": 9.68,
+    "clase_real": "papel",
+    "correcto": true
+  },
+  {
+    "imagen": "datos\\papel\\paper394.jpg",
+    "clase_predicha": "metal",
+    "confianza": 0.9960970282554626,
+    "probabilidades": {
+      "papel": 0.002639578189700842,
+      "plastico": 0.00126344570890069,
+      "metal": 0.9960970282554626
+    },
+    "tiempo_inferencia_ms": 7.61,
+    "clase_real": "papel",
+    "correcto": false
+  },
+  {
+    "imagen": "datos\\papel\\paper400.jpg",
+    "clase_predicha": "papel",
+    "confianza": 0.8670850396156311,
+    "probabilidades": {
+      "papel": 0.8670850396156311,
+      "plastico": 0.1307135373353958,
+      "metal": 0.0022014700807631016
+    },
+    "tiempo_inferencia_ms": 8.44,
+    "clase_real": "papel",
+    "correcto": true
+  },
+  {
+    "imagen": "datos\\papel\\paper468.jpg",
+    "clase_predicha": "papel",
+    "confianza": 0.8789945244789124,
+    "probabilidades": {
+      "papel": 0.8789945244789124,
+      "plastico": 0.12079303711652756,
+      "metal": 0.0002123928425135091
+    },
+    "tiempo_inferencia_ms": 7.67,
+    "clase_real": "papel",
+    "correcto": true
+  },
+  {
+    "imagen": "datos\\papel\\paper47.jpg",
+    "clase_predicha": "papel",
+    "confianza": 0.9999939203262329,
+    "probabilidades": {
+      "papel": 0.9999939203262329,
+      "plastico": 3.5515887475412455e-07,
+      "metal": 5.726372819481185e-06
+    },
+    "tiempo_inferencia_ms": 8.07,
+    "clase_real": "papel",
+    "correcto": true
+  },
+  {
+    "imagen": "datos\\papel\\paper506.jpg",
+    "clase_predicha": "papel",
+    "confianza": 0.9995983242988586,
+    "probabilidades": {
+      "papel": 0.9995983242988586,
+      "plastico": 0.00023188043269328773,
+      "metal": 0.00016974704340100288
+    },
+    "tiempo_inferencia_ms": 8.43,
+    "clase_real": "papel",
+    "correcto": true
+  },
+  {
+    "imagen": "datos\\papel\\paper53.jpg",
+    "clase_predicha": "papel",
+    "confianza": 0.9904786348342896,
+    "probabilidades": {
+      "papel": 0.9904786348342896,
+      "plastico": 0.009234609082341194,
+      "metal": 0.00028674688655883074
+    },
+    "tiempo_inferencia_ms": 7.73,
+    "clase_real": "papel",
+    "correcto": true
+  },
+  {
+    "imagen": "datos\\papel\\paper543.jpg",
+    "clase_predicha": "papel",
+    "confianza": 0.9939415454864502,
+    "probabilidades": {
+      "papel": 0.9939415454864502,
+      "plastico": 2.284030051669106e-05,
+      "metal": 0.0060356357134878635
+    },
+    "tiempo_inferencia_ms": 8.82,
+    "clase_real": "papel",
+    "correcto": true
+  },
+  {
+    "imagen": "datos\\papel\\paper587.jpg",
+    "clase_predicha": "papel",
+    "confianza": 0.8719176650047302,
+    "probabilidades": {
+      "papel": 0.8719176650047302,
+      "plastico": 0.12456588447093964,
+      "metal": 0.003516536671668291
+    },
+    "tiempo_inferencia_ms": 9.88,
+    "clase_real": "papel",
+    "correcto": true
+  },
+  {
+    "imagen": "datos\\papel\\paper68.jpg",
+    "clase_predicha": "papel",
+    "confianza": 0.9999667406082153,
+    "probabilidades": {
+      "papel": 0.9999667406082153,
+      "plastico": 1.5139893321247655e-06,
+      "metal": 3.167232353007421e-05
+    },
+    "tiempo_inferencia_ms": 9.77,
+    "clase_real": "papel",
+    "correcto": true
+  },
+  {
+    "imagen": "datos\\papel\\paper69.jpg",
+    "clase_predicha": "papel",
+    "confianza": 0.9999572038650513,
+    "probabilidades": {
+      "papel": 0.9999572038650513,
+      "plastico": 1.3802452485833783e-05,
+      "metal": 2.8932714485563338e-05
+    },
+    "tiempo_inferencia_ms": 7.56,
+    "clase_real": "papel",
+    "correcto": true
+  },
+  {
+    "imagen": "datos\\papel\\paper74.jpg",
+    "clase_predicha": "papel",
+    "confianza": 0.9998773336410522,
+    "probabilidades": {
+      "papel": 0.9998773336410522,
+      "plastico": 3.1881143058853922e-06,
+      "metal": 0.00011937771341763437
+    },
+    "tiempo_inferencia_ms": 8.42,
+    "clase_real": "papel",
+    "correcto": true
+  },
+  {
+    "imagen": "datos\\papel\\paper80.jpg",
+    "clase_predicha": "papel",
+    "confianza": 0.9963204860687256,
+    "probabilidades": {
+      "papel": 0.9963204860687256,
+      "plastico": 0.0036457772366702557,
+      "metal": 3.377594839548692e-05
+    },
+    "tiempo_inferencia_ms": 7.77,
+    "clase_real": "papel",
+    "correcto": true
+  },
+  {
+    "imagen": "datos\\plastico\\-265_jpg.rf.c69e9cffed656ff7eda4d382557c73bd.jpg",
+    "clase_predicha": "plastico",
+    "confianza": 0.9617180824279785,
+    "probabilidades": {
+      "papel": 0.0037488483358174562,
+      "plastico": 0.9617180824279785,
+      "metal": 0.03453311696648598
+    },
+    "tiempo_inferencia_ms": 7.45,
+    "clase_real": "plastico",
+    "correcto": true
+  },
+  {
+    "imagen": "datos\\plastico\\00000047_jpg.rf.38afd75611d221702f5a856ba0ebad43.jpg",
+    "clase_predicha": "plastico",
+    "confianza": 0.9997512698173523,
+    "probabilidades": {
+      "papel": 0.00021643425861839205,
+      "plastico": 0.9997512698173523,
+      "metal": 3.226237458875403e-05
+    },
+    "tiempo_inferencia_ms": 8.6,
+    "clase_real": "plastico",
+    "correcto": true
+  },
+  {
+    "imagen": "datos\\plastico\\00000144_jpg.rf.172f40f560422f32d40a4bf7e63727ba.jpg",
+    "clase_predicha": "plastico",
+    "confianza": 0.9999833106994629,
+    "probabilidades": {
+      "papel": 1.5642417139360987e-08,
+      "plastico": 0.9999833106994629,
+      "metal": 1.6664160284562968e-05
+    },
+    "tiempo_inferencia_ms": 8.12,
+    "clase_real": "plastico",
+    "correcto": true
+  },
+  {
+    "imagen": "datos\\plastico\\00000246_jpg.rf.9c4df0d4671a96441a1fde87a4aa41a3.jpg",
+    "clase_predicha": "plastico",
+    "confianza": 0.9999775886535645,
+    "probabilidades": {
+      "papel": 2.2240114049054682e-05,
+      "plastico": 0.9999775886535645,
+      "metal": 2.279024329254753e-07
+    },
+    "tiempo_inferencia_ms": 7.28,
+    "clase_real": "plastico",
+    "correcto": true
+  },
+  {
+    "imagen": "datos\\plastico\\00000315_jpg.rf.bbf2b54fbe176f95da0689d5a38f146a.jpg",
+    "clase_predicha": "plastico",
+    "confianza": 0.9998593330383301,
+    "probabilidades": {
+      "papel": 3.3511898891447345e-06,
+      "plastico": 0.9998593330383301,
+      "metal": 0.00013731172657571733
+    },
+    "tiempo_inferencia_ms": 8.97,
+    "clase_real": "plastico",
+    "correcto": true
+  },
+  {
+    "imagen": "datos\\plastico\\00000368_jpg.rf.2ae13b62e44d77f07fcbb4abb56a3b2c.jpg",
+    "clase_predicha": "plastico",
+    "confianza": 0.9559894800186157,
+    "probabilidades": {
+      "papel": 0.0008346875547431409,
+      "plastico": 0.9559894800186157,
+      "metal": 0.04317576438188553
+    },
+    "tiempo_inferencia_ms": 9.09,
+    "clase_real": "plastico",
+    "correcto": true
+  },
+  {
+    "imagen": "datos\\plastico\\00000466_jpg.rf.f30da9fcd95141c5484be6f6b1043076.jpg",
+    "clase_predicha": "plastico",
+    "confianza": 0.998160183429718,
+    "probabilidades": {
+      "papel": 0.0015328960726037621,
+      "plastico": 0.998160183429718,
+      "metal": 0.0003069150261580944
+    },
+    "tiempo_inferencia_ms": 7.5,
+    "clase_real": "plastico",
+    "correcto": true
+  },
+  {
+    "imagen": "datos\\plastico\\00000506_jpg.rf.39731ca34014a8b357c08d9c213a3a79.jpg",
+    "clase_predicha": "plastico",
+    "confianza": 0.9973033666610718,
+    "probabilidades": {
+      "papel": 0.0002812412567436695,
+      "plastico": 0.9973033666610718,
+      "metal": 0.002415394177660346
+    },
+    "tiempo_inferencia_ms": 7.24,
+    "clase_real": "plastico",
+    "correcto": true
+  },
+  {
+    "imagen": "datos\\plastico\\00000677_jpg.rf.2a870eb93501cad8799c25b330a3ff16.jpg",
+    "clase_predicha": "plastico",
+    "confianza": 0.9913145899772644,
+    "probabilidades": {
+      "papel": 0.00868492666631937,
+      "plastico": 0.9913145899772644,
+      "metal": 4.5658879344046e-07
+    },
+    "tiempo_inferencia_ms": 7.15,
+    "clase_real": "plastico",
+    "correcto": true
+  },
+  {
+    "imagen": "datos\\plastico\\00000727_jpg.rf.8d16b624f44c237679c2ce09b44f545d.jpg",
+    "clase_predicha": "plastico",
+    "confianza": 0.999671220779419,
+    "probabilidades": {
+      "papel": 0.00032866885885596275,
+      "plastico": 0.999671220779419,
+      "metal": 8.31166104831027e-08
+    },
+    "tiempo_inferencia_ms": 9.1,
+    "clase_real": "plastico",
+    "correcto": true
+  },
+  {
+    "imagen": "datos\\plastico\\00000764_jpg.rf.319cc74f85f363d163efe186fada6046.jpg",
+    "clase_predicha": "plastico",
+    "confianza": 0.999832034111023,
+    "probabilidades": {
+      "papel": 5.383389725466259e-05,
+      "plastico": 0.999832034111023,
+      "metal": 0.00011410730803618208
+    },
+    "tiempo_inferencia_ms": 7.61,
+    "clase_real": "plastico",
+    "correcto": true
+  },
+  {
+    "imagen": "datos\\plastico\\00000892_jpg.rf.cdc14e78da9764c7752420711190b486.jpg",
+    "clase_predicha": "plastico",
+    "confianza": 0.999940037727356,
+    "probabilidades": {
+      "papel": 5.319409319781698e-05,
+      "plastico": 0.999940037727356,
+      "metal": 6.744539859937504e-06
+    },
+    "tiempo_inferencia_ms": 7.26,
+    "clase_real": "plastico",
+    "correcto": true
+  },
+  {
+    "imagen": "datos\\plastico\\00000954_jpg.rf.e29aeed803e5d9569a3bfc377075e7c1.jpg",
+    "clase_predicha": "plastico",
+    "confianza": 0.9970976114273071,
+    "probabilidades": {
+      "papel": 0.002598063787445426,
+      "plastico": 0.9970976114273071,
+      "metal": 0.0003043373581022024
+    },
+    "tiempo_inferencia_ms": 21.09,
+    "clase_real": "plastico",
+    "correcto": true
+  },
+  {
+    "imagen": "datos\\plastico\\00000984_jpg.rf.616d9b6ad663db49d2f186683f4f364d.jpg",
+    "clase_predicha": "plastico",
+    "confianza": 0.9999632835388184,
+    "probabilidades": {
+      "papel": 1.3041891406828654e-06,
+      "plastico": 0.9999632835388184,
+      "metal": 3.545952858985402e-05
+    },
+    "tiempo_inferencia_ms": 9.4,
+    "clase_real": "plastico",
+    "correcto": true
+  },
+  {
+    "imagen": "datos\\plastico\\00000988_jpg.rf.abd457b7ba1ac3a6cf32e53c80c271a5.jpg",
+    "clase_predicha": "plastico",
+    "confianza": 0.9999926090240479,
+    "probabilidades": {
+      "papel": 5.1742235882557e-06,
+      "plastico": 0.9999926090240479,
+      "metal": 2.2008109681337373e-06
+    },
+    "tiempo_inferencia_ms": 8.52,
+    "clase_real": "plastico",
+    "correcto": true
+  },
+  {
+    "imagen": "datos\\plastico\\00001058_jpg.rf.999c8dd02bbe91eafeecd75bf8e81422.jpg",
+    "clase_predicha": "plastico",
+    "confianza": 0.9899251461029053,
+    "probabilidades": {
+      "papel": 2.0866666545771295e-06,
+      "plastico": 0.9899251461029053,
+      "metal": 0.010072753764688969
+    },
+    "tiempo_inferencia_ms": 13.51,
+    "clase_real": "plastico",
+    "correcto": true
+  },
+  {
+    "imagen": "datos\\plastico\\00001197_jpg.rf.99d6a618c8859a60374ad140db2eac2e.jpg",
+    "clase_predicha": "papel",
+    "confianza": 0.707451343536377,
+    "probabilidades": {
+      "papel": 0.707451343536377,
+      "plastico": 0.29163122177124023,
+      "metal": 0.0009173921425826848
+    },
+    "tiempo_inferencia_ms": 7.64,
+    "clase_real": "plastico",
+    "correcto": false
+  },
+  {
+    "imagen": "datos\\plastico\\20_jpg.rf.cd48a02a80ed6f1c4e65ae5bfce82614.jpg",
+    "clase_predicha": "plastico",
+    "confianza": 0.9971717000007629,
+    "probabilidades": {
+      "papel": 0.000278464169241488,
+      "plastico": 0.9971717000007629,
+      "metal": 0.002549858996644616
+    },
+    "tiempo_inferencia_ms": 7.46,
+    "clase_real": "plastico",
+    "correcto": true
+  },
+  {
+    "imagen": "datos\\plastico\\Datacluster-Bottles-and-Cups-22-_jpg.rf.408b9339c4c720a5f712015816ac8d6a.jpg",
+    "clase_predicha": "plastico",
+    "confianza": 0.9902721047401428,
+    "probabilidades": {
+      "papel": 0.00011443672701716423,
+      "plastico": 0.9902721047401428,
+      "metal": 0.00961341243237257
+    },
+    "tiempo_inferencia_ms": 7.02,
+    "clase_real": "plastico",
+    "correcto": true
+  },
+  {
+    "imagen": "datos\\plastico\\Datacluster-Bottles-and-Cups-82-_jpg.rf.52bff724be8a8a2d0f51cdc3a61f13b5.jpg",
+    "clase_predicha": "plastico",
+    "confianza": 0.9976453185081482,
+    "probabilidades": {
+      "papel": 0.00045547401532530785,
+      "plastico": 0.9976453185081482,
+      "metal": 0.0018992252880707383
+    },
+    "tiempo_inferencia_ms": 7.16,
+    "clase_real": "plastico",
+    "correcto": true
   }
 ]

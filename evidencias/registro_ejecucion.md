@@ -43,11 +43,28 @@
   8/8 predichas "papel", confianza 85–99.9 %, ~7 ms por imagen.
   Resultados en `resultados/predicciones/pruebas_tflite.json`.
 
-## FASE 6 — Pendiente
-- Dataset real (60 fotos) → re-ejecutar fases 2–5 con `--root datos`.
-- Pruebas web con fotos reales (una por clase) + capturas.
-- Regresión con mediciones reales.
-- Completar datos del estudiante en el .docx y enlace GitHub.
+## FASE 6 — Dataset real y entrenamiento definitivo (2026-12-05)
+
+- Inventario real: 1381 fotos válidas (papel 594, plástico 377, metal 410),
+  0 corruptas, 0 duplicados exactos.
+- `seleccionar_dataset.py` (semilla 42, dHash hamming ≤8, separación por
+  grupos): 300 seleccionadas → 100/clase, 80 train + 20 test por clase.
+  Clusters: papel 452, plástico 373, metal 320 (sin fuga entre train/test).
+- `entrenar_modelos.py --inventario inventario_seleccionado.csv --epocas 20`:
+  - Sequential: accuracy test 95.0 %, macro F1 0.9504 (192 train / 48 val / 60 test)
+  - Functional: accuracy test 95.0 %, macro F1 0.9496
+  - Seleccionado: Sequential (empate en accuracy, mejor macro F1, más simple).
+- `convertir_modelos.py --modelo sequential`: H5 + TFJS + TFLite regenerados
+  desde el modelo real (verificación pesos k3↔tf_keras: diff 6.6e-07).
+- TFLite evaluado sobre las 60 imágenes de prueba: accuracy 95.0 %,
+  tiempo medio 8.4 ms/imagen (resultados/predicciones/pruebas_tflite.json).
+- Web actualizada con el modelo real en web/modelo/.
+
+## Pendiente
+- Pruebas web manuales con fotos reales (una por clase) por el estudiante.
+- Regresión lineal: CSV de mediciones reales aún no registrado
+  (resultados/metricas/mediciones_hojas_peso.csv es solo plantilla).
+- Datos del estudiante y enlace GitHub en el .docx.
 
 ## Problemas resueltos
 1. tensorflowjs pip incompatible con TF 2.22 → --no-deps + stubs.

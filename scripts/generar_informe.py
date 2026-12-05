@@ -194,11 +194,11 @@ def main():
     add_grafico(doc, "ht01_dimensiones.png",
                 "Figura 3. Dimensiones (ancho × alto) de las fotografías.")
     doc.add_paragraph(
-        "NOTA: en esta versión del documento los gráficos corresponden a la "
-        "prueba técnica del pipeline con imágenes sintéticas. Deben "
-        "regenerarse con el dataset real ejecutando "
-        "`python scripts/preparar_datos.py --root datos` tras incorporar "
-        "las 60 fotografías.")
+        "El dataset definitivo se seleccionó con scripts/seleccionar_dataset.py "
+        "(semilla 42): de 1,381 fotografías válidas se eligieron 300 "
+        "equilibradas (100 por clase) agrupando casi-duplicados por dHash "
+        "para evitar fuga entre entrenamiento y prueba. División final: "
+        "240 entrenamiento / 60 prueba (80/20 por clase).")
 
     # ---------------- 5. HT-02 ----------------
     doc.add_page_break()
@@ -290,9 +290,10 @@ def main():
         "propio pipeline; no comparten exactamente el mismo procedimiento "
         "interno de conversión.")
     doc.add_paragraph(
-        "NOTA: las pruebas web con fotografías reales deben registrarse "
+        "Las pruebas web con fotografías reales deben registrarse "
         "con clase real, clase predicha, puntuación y resultado; capturas "
-        "en evidencias/.")
+        "en evidencias/. El modelo TFLite ya reprodujo el 95.0 % de "
+        "accuracy sobre las 60 imágenes de prueba (ver sección 8).")
 
     # ---------------- 8. HT-04 ----------------
     doc.add_page_break()
@@ -314,9 +315,11 @@ def main():
         datos = json.loads(pred.read_text(encoding="utf-8"))
         if datos and "error" not in datos[0]:
             tiempos = [d["tiempo_inferencia_ms"] for d in datos]
+            correctas = sum(1 for d in datos if d.get("correcto"))
             doc.add_paragraph(
-                f"Prueba técnica del pipeline (imágenes sintéticas): "
-                f"{len(datos)} inferencias, tiempo medio "
+                f"Evaluación TFLite sobre las {len(datos)} imágenes de "
+                f"prueba reales: accuracy {correctas/len(datos)*100:.1f} % "
+                f"(coincide con Keras), tiempo medio de inferencia "
                 f"{sum(tiempos)/len(tiempos):.1f} ms.")
 
     # ---------------- 9. TinyML ----------------
@@ -349,12 +352,12 @@ def main():
     # ---------------- 10-13 ----------------
     add_titulo(doc, "10. Resultados generales")
     doc.add_paragraph(
-        "El pipeline completo está verificado de extremo a extremo con "
-        "imágenes sintéticas de prueba técnica: inventario CSV, gráficos, "
-        "split reproducible, dos modelos entrenados, métricas, exportación "
-        "H5/TFJS/TFLite y las tres vías de inferencia. Las métricas "
-        "definitivas con el dataset real están pendientes de las 60 "
-        "fotografías del estudiante.")
+        "El modelo exportado a producción es el Sequential: ambos "
+        "alcanzaron 95.0 % de accuracy en prueba; el Sequential obtuvo un "
+        "macro F1 marginalmente superior (0.9504 vs 0.9496) y una "
+        "arquitectura más simple, por lo que se justifica su selección. "
+        "La evaluación TFLite sobre las mismas 60 imágenes de prueba "
+        "reprodujo exactamente el 95.0 % con ~8.4 ms por inferencia.")
     add_titulo(doc, "11. Problemas encontrados")
     for txt in [
         "Keras 3 eliminó el guardado .h5 → se resolvió reconstruyendo el "

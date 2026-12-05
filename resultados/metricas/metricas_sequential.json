@@ -1,71 +1,71 @@
 {
-  "accuracy_test": 1.0,
+  "accuracy_test": 0.95,
   "precision_por_clase": {
-    "papel": 1.0,
+    "papel": 0.9047619047619048,
     "plastico": 1.0,
-    "metal": 1.0
+    "metal": 0.95
   },
   "recall_por_clase": {
-    "papel": 1.0,
-    "plastico": 1.0,
-    "metal": 1.0
+    "papel": 0.95,
+    "plastico": 0.95,
+    "metal": 0.95
   },
   "f1_por_clase": {
-    "papel": 1.0,
-    "plastico": 1.0,
-    "metal": 1.0
+    "papel": 0.926829268292683,
+    "plastico": 0.9743589743589743,
+    "metal": 0.95
   },
-  "f1_macro": 1.0,
+  "f1_macro": 0.9503960808838858,
   "matriz_confusion": [
     [
-      2,
+      19,
       0,
+      1
+    ],
+    [
+      1,
+      19,
       0
     ],
     [
+      1,
       0,
-      2,
-      0
-    ],
-    [
-      0,
-      0,
-      2
+      19
     ]
   ],
   "reporte_clasificacion": {
     "papel": {
-      "precision": 1.0,
-      "recall": 1.0,
-      "f1-score": 1.0,
-      "support": 2.0
+      "precision": 0.9047619047619048,
+      "recall": 0.95,
+      "f1-score": 0.926829268292683,
+      "support": 20.0
     },
     "plastico": {
       "precision": 1.0,
-      "recall": 1.0,
-      "f1-score": 1.0,
-      "support": 2.0
+      "recall": 0.95,
+      "f1-score": 0.9743589743589743,
+      "support": 20.0
     },
     "metal": {
-      "precision": 1.0,
-      "recall": 1.0,
-      "f1-score": 1.0,
-      "support": 2.0
+      "precision": 0.95,
+      "recall": 0.95,
+      "f1-score": 0.95,
+      "support": 20.0
     },
-    "accuracy": 1.0,
+    "accuracy": 0.95,
     "macro avg": {
-      "precision": 1.0,
-      "recall": 1.0,
-      "f1-score": 1.0,
-      "support": 6.0
+      "precision": 0.9515873015873014,
+      "recall": 0.9499999999999998,
+      "f1-score": 0.9503960808838858,
+      "support": 60.0
     },
     "weighted avg": {
-      "precision": 1.0,
-      "recall": 1.0,
-      "f1-score": 1.0,
-      "support": 6.0
+      "precision": 0.9515873015873015,
+      "recall": 0.95,
+      "f1-score": 0.9503960808838857,
+      "support": 60.0
     }
   },
   "modelo": "sequential",
-  "epocas_ejecutadas": 15
+  "epocas_ejecutadas": 20
 }

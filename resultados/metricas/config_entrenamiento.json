@@ -13,7 +13,7 @@
   "backbone": "MobileNetV2 imagenet, congelado",
   "semilla": 42,
   "batch_size": 16,
-  "epocas_max": 15,
+  "epocas_max": 20,
   "paciencia": 8,
   "lr": 0.001,
   "fine_tuning": false,
