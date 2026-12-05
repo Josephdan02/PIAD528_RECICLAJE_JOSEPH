@@ -3,121 +3,203 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>RECYCLE VISION AI — Clasificador de materiales reciclables</title>
-<link rel="stylesheet" href="css/styles.css">
+<title>RECYCLE VISION AI — Neural Material Scanner</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css?v=6">
 </head>
 <body>
 
-<header class="cabecera">
-  <div class="contenedor cabecera__inner">
+<!-- Grano superficial fractal -->
+<div class="grano" aria-hidden="true"></div>
+
+<!-- ================= HUD HEADER ================= -->
+<header class="hud">
+  <div class="hud__inner">
     <div class="marca">
       <svg class="marca__icono" viewBox="0 0 24 24" fill="none"
-           stroke="currentColor" stroke-width="1.8"
+           stroke="currentColor" stroke-width="1.6"
            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
         <path d="M7 3h10l4 6-9 12L3 9l4-6z"/>
         <path d="M3 9h18"/>
         <path d="M12 21 8.5 9l3.5-6 3.5 6L12 21z"/>
       </svg>
       <div>
-        <h1 class="marca__nombre">RECYCLE VISION AI</h1>
-        <p class="marca__sub">Clasificador inteligente de materiales reciclables</p>
+        <h1 class="marca__nombre">RECYCLE<span>VISION</span> AI</h1>
+        <p class="marca__sub">NEURAL MATERIAL SCANNER // PIAD-528</p>
       </div>
     </div>
+
+    <div class="hud__telemetria" aria-hidden="true">
+      <span class="hud__chip"><i class="hud__led"></i>ENGINE <b id="teleBackend">TFJS</b></span>
+      <span class="hud__chip">INFER <b id="teleInferencia">— ms</b></span>
+      <span class="hud__chip">FPS <b id="teleFps">—</b></span>
+    </div>
+
     <div class="estado-modelo" id="estadoModelo" role="status">
-      <span class="estado-modelo__punto" id="puntoEstado"></span>
+      <svg class="estado-modelo__onda" viewBox="0 0 24 12" aria-hidden="true">
+        <polyline points="0,6 3,6 4,2 6,10 8,6 12,6 13,3 15,9 17,6 21,6 22,4 24,6"
+                  fill="none" stroke="currentColor" stroke-width="1.4"/>
+      </svg>
       <span id="textoEstado">Cargando modelo…</span>
     </div>
   </div>
 </header>
 
-<main class="contenedor">
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="contenedor hero__grid">
+    <div class="hero__contenido">
+      <p class="hero__kicker reveal">SISTEMA DE CLASIFICACIÓN LOCAL · 100% EN TU NAVEGADOR</p>
+      <h2 class="hero__titulo">
+        <span class="linea"><span class="palabra">Identifica</span> <span class="palabra">papel,</span></span>
+        <span class="linea"><span class="palabra">plástico</span> <span class="palabra">y</span></span>
+        <span class="linea"><span class="palabra palabra--acento">metal</span> <span class="palabra">con</span></span>
+        <span class="linea"><span class="palabra">una</span> <span class="palabra palabra--acento">fotografía</span></span>
+      </h2>
+      <p class="hero__sub reveal">Sube una imagen y el modelo la clasifica en tiempo real,
+         sin enviar datos a ningún servidor.</p>
+    </div>
+    <div class="hero__visual">
+      <canvas id="canvas3d" aria-hidden="true"></canvas>
+    </div>
+  </div>
+</section>
 
-  <section class="hero">
-    <h2>Identifica papel, plástico y metal<br>con una fotografía</h2>
-    <p>Sube una imagen y el modelo la clasifica en tiempo real,
-       directamente en tu navegador con TensorFlow.js.</p>
-  </section>
+<!-- ================= TICKER DE MATERIALES ================= -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker__pista">
+    <span>01 / PAPEL — CELULOSA Y CARTÓN · CLASE 01</span>
+    <span>02 / PLÁSTICO — POLÍMEROS PET · HDPE · CLASE 02</span>
+    <span>03 / METAL — ALUMINIO Y ALEACIONES · CLASE 03</span>
+    <span>04 / INFERENCIA LOCAL — ZERO LATENCY · TENSORFLOW.JS WEBGL</span>
+    <span>01 / PAPEL — CELULOSA Y CARTÓN · CLASE 01</span>
+    <span>02 / PLÁSTICO — POLÍMEROS PET · HDPE · CLASE 02</span>
+    <span>03 / METAL — ALUMINIO Y ALEACIONES · CLASE 03</span>
+    <span>04 / INFERENCIA LOCAL — ZERO LATENCY · TENSORFLOW.JS WEBGL</span>
+  </div>
+</div>
 
-  <section class="paneles">
+<main class="contenedor estudio">
 
-    <!-- Zona de carga -->
-    <div class="tarjeta tarjeta--carga">
-      <h3 class="tarjeta__titulo">Fotografía del material</h3>
+  <!-- ================= SCANNER STUDIO ================= -->
+  <section class="bento">
+
+    <!-- Módulo izquierdo: Dropzone táctico -->
+    <div class="modulo modulo--carga" id="moduloCarga">
+      <header class="modulo__head">
+        <span class="modulo__tag">MÓDULO 01</span>
+        <h3 class="modulo__titulo">CAPTURA TÁCTICA</h3>
+      </header>
+
       <label class="zona-carga" id="zonaCarga" for="inputImagen">
         <input type="file" id="inputImagen" accept="image/*" hidden>
+        <span class="zona-carga__grid" aria-hidden="true"></span>
+        <span class="esquina esquina--tl"></span>
+        <span class="esquina esquina--tr"></span>
+        <span class="esquina esquina--bl"></span>
+        <span class="esquina esquina--br"></span>
+        <span class="zona-carga__laser" aria-hidden="true"></span>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-             stroke-width="1.6" stroke-linecap="round"
+             stroke-width="1.5" stroke-linecap="round"
              stroke-linejoin="round" aria-hidden="true">
           <rect x="3" y="3" width="18" height="18" rx="2"/>
           <circle cx="9" cy="9" r="2"/>
           <path d="m21 15-4.5-4.5L6 21"/>
         </svg>
-        <p><strong>Haz clic para seleccionar</strong> o arrastra una imagen aquí</p>
-        <span class="zona-carga__nota">JPG, PNG o WEBP · se procesa localmente</span>
+        <p class="zona-carga__texto"><strong>SELECCIONAR</strong> O ARRASTRAR IMAGEN</p>
+        <span class="zona-carga__nota">JPG · PNG · WEBP — PROCESAMIENTO LOCAL</span>
       </label>
+
       <div class="acciones">
-        <button type="button" id="btnLimpiar" class="boton boton--secundario" disabled>
-          Limpiar imagen
+        <button type="button" id="btnLimpiar" class="btn-mecanico" disabled>
+          <span class="btn-mecanico__cara"></span>LIMPIAR IMAGEN
         </button>
       </div>
+      <p class="nota-tecnica" id="mensajeError" hidden></p>
     </div>
 
-    <!-- Vista previa -->
-    <div class="tarjeta tarjeta--vista">
-      <h3 class="tarjeta__titulo">Vista previa</h3>
-      <div class="vista-previa" id="vistaPrevia">
-        <div class="vista-previa__vacio" id="vistaVacia">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-               stroke-width="1.4" stroke-linecap="round"
-               stroke-linejoin="round" aria-hidden="true">
-            <rect x="3" y="3" width="18" height="18" rx="2"/>
-            <circle cx="9" cy="9" r="2"/>
-            <path d="m21 15-4.5-4.5L6 21"/>
-          </svg>
-          <p>Sin imagen seleccionada</p>
+    <!-- Módulo derecho: Visor AR -->
+    <div class="modulo modulo--visor" id="moduloVisor">
+      <header class="modulo__head">
+        <span class="modulo__tag">MÓDULO 02</span>
+        <h3 class="modulo__titulo">CÁMARA DE ESCANEO</h3>
+        <span class="modulo__rec">● REC</span>
+      </header>
+
+      <div class="visor" id="visorOptico">
+        <span class="reticula reticula--tl"></span>
+        <span class="reticula reticula--tr"></span>
+        <span class="reticula reticula--bl"></span>
+        <span class="reticula reticula--br"></span>
+        <span class="linea-escaneo" id="lineaEscaneo" aria-hidden="true"></span>
+        <div class="visor__coords" aria-hidden="true">
+          <span>X:000 Y:000</span><span>FOV 224×224</span><span>ISO AUTO</span>
         </div>
-        <img id="imgPrevia" alt="Vista previa de la imagen a clasificar" hidden>
+        <div class="vista-previa" id="vistaPrevia">
+          <div class="vista-previa__vacio" id="vistaVacia">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="1.3" stroke-linecap="round"
+                 stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="2"/>
+              <circle cx="9" cy="9" r="2"/>
+              <path d="m21 15-4.5-4.5L6 21"/>
+            </svg>
+            <p>ESPERANDO FRAME…</p>
+          </div>
+          <img id="imgPrevia" alt="Vista previa de la imagen a clasificar" hidden>
+        </div>
       </div>
     </div>
-
   </section>
 
-  <!-- Resultado -->
-  <section class="tarjeta tarjeta--resultado" id="tarjetaResultado" hidden>
+  <!-- ================= RESULTADO ================= -->
+  <section class="tarjeta-resultado" id="tarjetaResultado" hidden>
     <div class="resultado">
       <div class="resultado__principal">
-        <span class="resultado__etiqueta">Material predicho</span>
+        <span class="resultado__etiqueta">MATERIAL DETECTADO</span>
         <span class="resultado__clase" id="resultadoClase">—</span>
-        <span class="resultado__confianza">Confianza: <strong id="resultadoConfianza">—</strong></span>
+        <span class="resultado__confianza">CONF <strong id="resultadoConfianza">—</strong></span>
       </div>
       <div class="resultado__barras" id="resultadoBarras"></div>
     </div>
   </section>
 
-  <!-- Información técnica -->
-  <section class="tarjeta tarjeta--info">
-    <h3 class="tarjeta__titulo">Información del modelo</h3>
+  <!-- ================= PIPELINE NEURONAL ================= -->
+  <section class="pipeline">
+    <header class="modulo__head">
+      <span class="modulo__tag">SISTEMA</span>
+      <h3 class="modulo__titulo">PIPELINE DE INFERENCIA LOCAL</h3>
+    </header>
+    <div class="pipeline__pasos">
+      <div class="paso"><b>01</b><span>CAPTURA</span><p>Imagen → tensor RGB 224×224</p></div>
+      <div class="paso"><b>02</b><span>NORMALIZAR</span><p>×2−1 → rango [-1,1]</p></div>
+      <div class="paso"><b>03</b><span>MOBILE NET</span><p>Backbone MobileNetV2</p></div>
+      <div class="paso"><b>04</b><span>SOFTMAX</span><p>3 clases · probabilidades</p></div>
+    </div>
     <dl class="info-tecnica" id="infoTecnica">
-      <div><dt>Arquitectura</dt><dd id="infoArquitectura">—</dd></div>
-      <div><dt>Entrada</dt><dd id="infoEntrada">—</dd></div>
-      <div><dt>Clases</dt><dd id="infoClases">papel · plástico · metal</dd></div>
-      <div><dt>Formato</dt><dd>TensorFlow.js (exportado desde Keras)</dd></div>
+      <div><dt>ARQUITECTURA</dt><dd id="infoArquitectura">—</dd></div>
+      <div><dt>ENTRADA</dt><dd id="infoEntrada">—</dd></div>
+      <div><dt>CLASES</dt><dd id="infoClases">papel · plástico · metal</dd></div>
+      <div><dt>FORMATO</dt><dd>TENSORFLOW.JS GRAPH-MODEL</dd></div>
+      <div><dt>BACKEND</dt><dd id="infoBackend">—</dd></div>
     </dl>
-    <p class="nota-tecnica" id="mensajeError" hidden></p>
   </section>
 
 </main>
 
 <footer class="pie">
   <div class="contenedor pie__inner">
-    <p>RECYCLE VISION AI · Trabajo integrador PIAD-528 ·
-       Ingeniería de Software con Inteligencia Artificial · SENATI</p>
-    <p class="pie__curso">Taller de Desarrollo de Aplicaciones con Machine Learning ·
-       Ing. Darwin Uzuriaga Claudio</p>
+    <p>RECYCLE VISION AI · TRABAJO INTEGRADOR PIAD-528 · ING. SOFTWARE CON IA · SENATI</p>
+    <p class="pie__curso">TALLER DE DESARROLLO DE APLICACIONES CON MACHINE LEARNING · ING. DARWIN UZURIAGA CLAUDIO</p>
   </div>
 </footer>
 
+<script src="js/vendor/three.min.js"></script>
 <script src="js/vendor/tf.min.js"></script>
-<script src="js/app.js"></script>
+<script src="js/scene3d.js?v=6"></script>
+<script src="js/interactions.js?v=6"></script>
+<script src="js/app.js?v=6"></script>
 </body>
 </html>

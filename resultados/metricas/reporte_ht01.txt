@@ -1,13 +1,13 @@
 ================================================================
 RECYCLE VISION AI - HT-01: REPORTE DE PREPARACION DE DATOS
 ================================================================
-Fecha/hora      : 2026-12-05T09:18:16
+Fecha/hora      : 2026-12-05T10:08:10
 Sistema         : Windows 11
 Procesador      : AMD64 Family 26 Model 96 Stepping 0, AuthenticAMD
 GPU (TF)        : no disponible (CPU)
-RAM total/dispo : 33.5 GB / 6.6 GB
+RAM total/dispo : 33.5 GB / 6.8 GB
 Semilla split   : 42
-Tiempo ejecucion: 8.38 s
+Tiempo ejecucion: 7.86 s
 
 RESUMEN POR CLASE
 grupo     entrenamiento  prueba

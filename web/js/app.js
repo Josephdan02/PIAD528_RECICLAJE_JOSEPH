@@ -4,6 +4,12 @@
 
 const CLASES_FALLBACK = ["papel", "plastico", "metal"];
 const TAMANO = 224;
+// Colores por clase (misma paleta que el CSS)
+const COLORES_CLASE = {
+  papel: "#FF6B00",
+  plastico: "#CCFF00",
+  metal: "#00F0FF",
+};
 
 const $ = (id) => document.getElementById(id);
 
@@ -51,10 +57,14 @@ async function cargarModelo() {
   estadoCarga("Cargando modelo…");
   try {
     modelo = await tf.loadGraphModel("modelo/model.json");
-    estadoCarga("Modelo listo", "listo");
-    infoArquitectura.textContent = modelo.artifact?.modelTopology
-      ? "MobileNetV2 (transfer learning)" : "TensorFlow.js";
+    estadoCarga("MODELO LISTO", "listo");
+    infoArquitectura.textContent = "MobileNetV2 · Transfer Learning";
     infoEntrada.textContent = `${TAMANO} × ${TAMANO} px`;
+    const backend = tf.getBackend();
+    const telB = document.getElementById("teleBackend");
+    const infoB = document.getElementById("infoBackend");
+    if (telB) telB.textContent = backend.toUpperCase();
+    if (infoB) infoB.textContent = backend.toUpperCase();
   } catch (err) {
     console.error(err);
     estadoCarga("Modelo no disponible", "error");
@@ -141,10 +151,17 @@ async function predecir() {
     return centrado.expandDims(0);        // [1,224,224,3]
   });
 
+  const t0 = performance.now();
   const salida = modelo.predict(tensor);
   const probs = await salida.data();
+  const ms = performance.now() - t0;
   tensor.dispose();
   salida.dispose();
+
+  const telI = document.getElementById("teleInferencia");
+  if (telI) telI.textContent = ms.toFixed(0) + " ms";
+  window.dispatchEvent(new Event("rv:prediccion"));
+  if (typeof window.__pulsoEscaner === "function") window.__pulsoEscaner();
 
   const valores = Array.from(probs);
   const idxMayor = valores.indexOf(Math.max(...valores));
@@ -157,16 +174,25 @@ async function predecir() {
   resultadoBarras.innerHTML = "";
   etiquetas.forEach((nombre, i) => {
     const pct = valores[i] * 100;
+    const esGanadora = i === idxMayor;
+    const tenue = pct < 5;
     const fila = document.createElement("div");
-    fila.className = "barra-clase";
+    fila.className = "barra-clase"
+      + (esGanadora ? " barra-clase--ganadora" : "")
+      + (tenue ? " barra-clase--tenue" : "");
     fila.innerHTML = `
       <span class="barra-clase__nombre">${nombre}</span>
       <span class="barra-clase__pista">
-        <span class="barra-clase__valor" style="width:0%"></span>
+        <span class="barra-clase__valor barra-clase__valor--${nombre}"
+              style="width:0%"></span>
       </span>
       <span class="barra-clase__pct">${pct.toFixed(1)}%</span>`;
     resultadoBarras.appendChild(fila);
     const barra = fila.querySelector(".barra-clase__valor");
+    barra.style.background = COLORES_CLASE[nombre] || "#48CAE4";
+    if (esGanadora) {
+      barra.style.boxShadow = `0 0 14px ${COLORES_CLASE[nombre] || "#48CAE4"}, 0 0 30px ${COLORES_CLASE[nombre] || "#48CAE4"}55`;
+    }
     requestAnimationFrame(() =>
       requestAnimationFrame(() => { barra.style.width = pct + "%"; })
     );
