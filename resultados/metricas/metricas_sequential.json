@@ -1,0 +1,71 @@
+{
+  "accuracy_test": 1.0,
+  "precision_por_clase": {
+    "papel": 1.0,
+    "plastico": 1.0,
+    "metal": 1.0
+  },
+  "recall_por_clase": {
+    "papel": 1.0,
+    "plastico": 1.0,
+    "metal": 1.0
+  },
+  "f1_por_clase": {
+    "papel": 1.0,
+    "plastico": 1.0,
+    "metal": 1.0
+  },
+  "f1_macro": 1.0,
+  "matriz_confusion": [
+    [
+      2,
+      0,
+      0
+    ],
+    [
+      0,
+      2,
+      0
+    ],
+    [
+      0,
+      0,
+      2
+    ]
+  ],
+  "reporte_clasificacion": {
+    "papel": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "plastico": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "metal": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 6.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 6.0
+    }
+  },
+  "modelo": "sequential",
+  "epocas_ejecutadas": 15
+}

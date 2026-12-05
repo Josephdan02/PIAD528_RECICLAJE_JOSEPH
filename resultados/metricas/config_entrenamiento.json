@@ -1,0 +1,23 @@
+{
+  "clases": [
+    "papel",
+    "plastico",
+    "metal"
+  ],
+  "tamano_entrada": [
+    224,
+    224
+  ],
+  "preprocesamiento": "resize 224x224, /255, luego x*2-1 (rango [-1,1])",
+  "aumento_datos": "flip horizontal, brillo, contraste (solo train)",
+  "backbone": "MobileNetV2 imagenet, congelado",
+  "semilla": 42,
+  "batch_size": 16,
+  "epocas_max": 15,
+  "paciencia": 8,
+  "lr": 0.001,
+  "fine_tuning": false,
+  "tensorflow": "2.22.0",
+  "keras": "3.15.1",
+  "dispositivo": "CPU"
+}

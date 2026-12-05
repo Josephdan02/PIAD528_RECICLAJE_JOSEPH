@@ -1,0 +1,90 @@
+[
+  {
+    "imagen": "datos_prueba\\papel\\sintetico_papel_00.jpg",
+    "clase_predicha": "papel",
+    "confianza": 0.8524965047836304,
+    "probabilidades": {
+      "papel": 0.8524965047836304,
+      "plastico": 0.008620742708444595,
+      "metal": 0.13888274133205414
+    },
+    "tiempo_inferencia_ms": 7.52
+  },
+  {
+    "imagen": "datos_prueba\\papel\\sintetico_papel_01.jpg",
+    "clase_predicha": "papel",
+    "confianza": 0.9986016154289246,
+    "probabilidades": {
+      "papel": 0.9986016154289246,
+      "plastico": 0.0009053420508280396,
+      "metal": 0.0004930996219627559
+    },
+    "tiempo_inferencia_ms": 6.73
+  },
+  {
+    "imagen": "datos_prueba\\papel\\sintetico_papel_02.jpg",
+    "clase_predicha": "papel",
+    "confianza": 0.9974082112312317,
+    "probabilidades": {
+      "papel": 0.9974082112312317,
+      "plastico": 0.0008895274950191379,
+      "metal": 0.0017022957326844335
+    },
+    "tiempo_inferencia_ms": 7.29
+  },
+  {
+    "imagen": "datos_prueba\\papel\\sintetico_papel_03.jpg",
+    "clase_predicha": "papel",
+    "confianza": 0.9495256543159485,
+    "probabilidades": {
+      "papel": 0.9495256543159485,
+      "plastico": 0.03482205420732498,
+      "metal": 0.015652334317564964
+    },
+    "tiempo_inferencia_ms": 6.68
+  },
+  {
+    "imagen": "datos_prueba\\papel\\sintetico_papel_04.jpg",
+    "clase_predicha": "papel",
+    "confianza": 0.9851841926574707,
+    "probabilidades": {
+      "papel": 0.9851841926574707,
+      "plastico": 0.012190833687782288,
+      "metal": 0.002624937565997243
+    },
+    "tiempo_inferencia_ms": 7.21
+  },
+  {
+    "imagen": "datos_prueba\\papel\\sintetico_papel_05.jpg",
+    "clase_predicha": "papel",
+    "confianza": 0.9940407872200012,
+    "probabilidades": {
+      "papel": 0.9940407872200012,
+      "plastico": 0.0024251281283795834,
+      "metal": 0.0035341677721589804
+    },
+    "tiempo_inferencia_ms": 12.08
+  },
+  {
+    "imagen": "datos_prueba\\papel\\sintetico_papel_06.jpg",
+    "clase_predicha": "papel",
+    "confianza": 0.9980745315551758,
+    "probabilidades": {
+      "papel": 0.9980745315551758,
+      "plastico": 0.0009182178764604032,
+      "metal": 0.001007293933071196
+    },
+    "tiempo_inferencia_ms": 7.51
+  },
+  {
+    "imagen": "datos_prueba\\papel\\sintetico_papel_07.jpg",
+    "clase_predicha": "papel",
+    "confianza": 0.9910036325454712,
+    "probabilidades": {
+      "papel": 0.9910036325454712,
+      "plastico": 0.00335133564658463,
+      "metal": 0.0056450823321938515
+    },
+    "tiempo_inferencia_ms": 7.58
+  }
+]

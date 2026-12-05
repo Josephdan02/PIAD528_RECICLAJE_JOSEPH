@@ -1,0 +1,32 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Node / TensorFlow.js (solo se versiona js/vendor/tf.min.js)
+web/node_modules/
+web/package-lock.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Datos pesados / generados (opcional: descomenta si el dataset es privado)
+# datos/
+# *.tflite
+# *.h5
+# modelos/
+
+# Logs y temporales
+*.log
+.DS_Store
+Thumbs.db

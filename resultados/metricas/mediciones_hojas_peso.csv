@@ -1,0 +1,4 @@
+hojas,peso_g
+# Escribe una medicion por linea: hojas = numero de hojas de papel,
+# peso_g = peso total en gramos medido con balanza.
+# Ejemplo (BORRAR antes de usar con datos reales): 10,52.3
